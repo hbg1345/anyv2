@@ -1,6 +1,6 @@
 [
   {
-    "active": true,
+    "active": false,
     "force_recompute_latents": false,
     "video_name": "An Old Man Doing Exercises For The Body And Mind",
     "recon_config":
@@ -30,10 +30,20 @@
     "image_size": [512, 512]
   },
   {
+    "active": true,
+    "force_recompute_latents": false,
+    "video_name":"test",
+    "image_size": [360, 640],
+    "recon_config":
+        {
+          "enable_recon": false
+        }
+  },
+  {
     "active": false,
     "force_recompute_latents": false,
     "video_name":"Your-Video-Name",
-    "image_size": [512, 512],
+    "image_size": [360, 640],
     "recon_config":
         {
           "enable_recon": false

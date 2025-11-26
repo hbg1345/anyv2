@@ -110,7 +110,7 @@ def main(template_config, configs_list):
 
         # Override the config with the data_meta_entry
         config = OmegaConf.merge(template_config, OmegaConf.create(config_entry))
-
+        
         config.video_path = os.path.join(config.video_dir, config.video_name + ".mp4")
         config.video_frames_path = os.path.join(config.video_dir, config.video_name)
 

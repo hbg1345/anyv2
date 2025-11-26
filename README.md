@@ -121,7 +121,7 @@ Please put the edited first frame images in the ```demo/Your-Video-Name/edited_f
 4. Add an entry to the ```group_config.json``` files located in ```i2vgen-xl/configs/group_ddim_inversion``` and ```i2vgen-xl/configs/group_pnp_edit``` directories for your video, following the provided examples. 
 5. Run the inference command:
 ```bash
-cd i2vgen-xl/scripts
+cd i2vgen-xl/**scripts**
 bash run_group_ddim_inversion.sh
 bash run_group_pnp_edit.sh
 ```

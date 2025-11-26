@@ -1,5 +1,5 @@
 import argparse
-from moviepy.editor import VideoFileClip
+from moviepy import VideoFileClip
 import os
 import glob
 import random

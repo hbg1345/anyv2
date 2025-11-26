@@ -82,7 +82,7 @@ def main(template_config, configs_list):
 
         # Update the related paths to absolute paths
         config.video_path = os.path.join(config.video_dir, config.video_name + ".mp4")
-        config.video_frames_path = os.path.join(config.video_dir, config.video_name)
+        config.video_frames_path = os.path.join(config.video_dir, config.video_name).replace('\\', '/')
         config.edited_first_frame_path = os.path.join(config.data_dir, config.edited_first_frame_path)
         logger.info(f"config: {OmegaConf.to_yaml(config)}")
 

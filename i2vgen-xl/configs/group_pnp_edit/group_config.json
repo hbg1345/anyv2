@@ -1,6 +1,6 @@
 [
   {
-    "active": true,
+    "active": false,
     "task_name": "Prompt-Based-Editing",
     "video_name":"An Old Man Doing Exercises For The Body And Mind",
     "edited_first_frame_path":"demo/An Old Man Doing Exercises For The Body And Mind/edited_first_frame/turn man into robot.png",
@@ -159,6 +159,20 @@
     "pnp_f_t": 0.2,
     "pnp_spatial_attn_t": 0.2,
     "pnp_temp_attn_t":0.5
+  },
+  {
+    "active": true,
+    "task_name": "Prompt-Based-Editing",
+    "video_name":"test",
+    "edited_first_frame_path":"demo/test/edited_first_frame/change backgroudn to beach.png",
+    "editing_prompt":"a girl dancing on the beach",
+    "edited_video_name": "a girl dancing on the beach",
+    "ddim_init_latents_t_idx": 0,
+    "image_size": [360, 640],
+    "pnp_f_t": 1.0,
+    "pnp_spatial_attn_t": 1.0,
+    "pnp_temp_attn_t":1.0,
+    "n_frames": 1500
   },
   {
     "active": false,
